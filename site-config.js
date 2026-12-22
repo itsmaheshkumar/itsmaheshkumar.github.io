@@ -10,7 +10,7 @@ window.PORTFOLIO = {
   githubProfile: "https://github.com/itsmaheshkumar",
 
   photo: "assets/profile-photo.jpeg",
-  resume: "",    // Later: set to "assets/resume.pdf" ONLY after adding a public-safe PDF.
+  resume: "assets/resume.pdf",    // Later: set to "assets/resume.pdf" ONLY after adding a public-safe PDF.
 
   projectGitHub: "https://github.com/itsmaheshkumar/SmartRetail-AI",
   projectDemo: "https://mainpy-vrpbv2hqriaynnnfttn5a5.streamlit.app/",
