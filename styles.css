@@ -273,8 +273,7 @@ h1 em {color: var(--accent); font-style: normal}
 .portrait-placeholder svg {width:60%;max-width:175px;height:auto;margin:0 0 13px;color:#749f9e}
 .portrait-placeholder strong {color:#d4eae8;font-size:11px;letter-spacing:.2em}
 .portrait-placeholder small {font-size:11px;max-width:205px;line-height:1.5;color:#92a7be}
-.portrait-frame figcaption {position:absolute;z-index:3;bottom:0;left:0;right:0;padding:12px 20px;background:linear-gradient(transparent,rgba(6,17,29,.88) 25%);font-weight:750;font-size:13px}
-.portrait-frame figcaption span {display:block;color:#b5c9d8;font-weight:500;font-size:10px;letter-spacing:.04em}
+.portrait-frame figcaption {position:absolute;z-index:3;bottom:0;left:0;right:0;padding:12px 20px;background:linear-gradient(transparent,rgba(6,17,29,.88) 25%);font-weight:750;font-size:13px;text-align: center;}
 .about-quickfacts {display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:30px}
 .about-quickfacts>div {padding:19px 17px;border:1px solid var(--border);border-radius:12px;background:rgba(255,255,255,.02)}
 .about-quickfacts span,.about-quickfacts strong,.about-quickfacts small {display:block}
