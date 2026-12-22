@@ -15,7 +15,7 @@ window.PORTFOLIO = {
   githubProfile: "https://github.com/itsmaheshkumar",
 
   // Optional files: add these only after you review what visitors will be able to see.
-  photo: "https://github.com/itsmaheshkumar.png", // Uses your GitHub avatar; change to assets/profile-photo.jpg later if preferred
+  photo: "assets/profile-photo.jpeg", // Uses your GitHub avatar; change to assets/profile-photo.jpg later if preferred
   resume: "",    // Later: set to "assets/resume.pdf" ONLY after adding a public-safe PDF.
 
   // Existing project references.
